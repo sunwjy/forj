@@ -5,7 +5,7 @@
 
 ## 배경
 
-forj에는 회원가입과 로그인이 없고, **공유 링크**를 가진 사람은 누구나 그 **여행**을 보고 편집할 수 있습니다. 다른 사람의 편집은 몇 초 안에 반영되어야 합니다. Supabase에서 이를 구현하는 방법은 [조사 문서](https://github.com/sunwjy/forj/blob/research/supabase-link-access/docs/research/supabase-link-access.md)에 정리되어 있습니다. 결정 과정은 [공유 링크 기반 접근 제어 아키텍처 결정](https://github.com/sunwjy/forj/issues/3)에 기록되어 있습니다.
+forj에는 회원가입과 로그인이 없고, **공유 링크**를 가진 사람은 누구나 그 **여행**을 보고 편집할 수 있습니다. 다른 사람의 편집은 몇 초 안에 반영되어야 합니다. Supabase에서 이를 구현하는 방법은 [조사 문서](../research/supabase-link-access.md)에 정리되어 있습니다. 결정 과정은 [공유 링크 기반 접근 제어 아키텍처 결정](https://github.com/sunwjy/forj/issues/3)에 기록되어 있습니다.
 
 ## 결정
 
